@@ -22,6 +22,7 @@ Complete ROS 2 Humble + AutoDRIVE Simulator implementation, evidence logs, video
 - [`videos/02_path_planning.mp4`](videos/02_path_planning.mp4) — Euclidean distance transform wall-clearance field and Dijkstra global path (`767` waypoints, `43.00 m`)
 - [`videos/03_path_smoothing.mp4`](videos/03_path_smoothing.mp4) — Douglas-Peucker simplification (`27` control pts) + PCHIP spline smoothing (`421` waypoints, **`0.500 m`** min wall clearance) and curvature profile
 - [`videos/04_two_cars_10laps_race.mp4`](videos/04_two_cars_10laps_race.mp4) — Dual-car Track 1 10-lap telemetry replay (live speeds, trajectories, gap, and lap scoreboard)
+- launch two car = https://youtu.be/QqlfmRBmoqo
 - [`videos/05_screencast_track1_2cars_hud.mp4`](videos/05_screencast_track1_2cars_hud.mp4) — Live AutoDRIVE Simulator screen recording (cropped cleanly to the Track 1 simulator viewport) overlaid with synced dual-car speeds (`m/s`), all 10 lap times, and fastest lap highlights (`31.000 s`, `32.000 s`)
 
 ---
