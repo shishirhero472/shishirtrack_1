@@ -1,0 +1,29 @@
+Running 2-Car 10-Lap Race on Track 1 (Bag: /home/user/.gemini/antigravity/scratch/f1tenth_track1_project/rosbags/track1_2cars_10laps_20261215_040825)
+[CAR 1] [WARN] [1797275306.931524195] [pid_controller_node]: Non-ideal bridge: tail curvature 1.21 1/m (limit 1.40), joint kink 34° (limit 25°). Using the best available; consider loop_bridge_mode:="hermite".
+[CAR 2] [WARN] [1797275306.931586282] [pid_controller_car2]: Non-ideal bridge: tail curvature 1.21 1/m (limit 1.40), joint kink 34° (limit 25°). Using the best available; consider loop_bridge_mode:="hermite".
+[CAR 1] [INFO] [1797275306.932122189] [pid_controller_node]: Loop closed: 1 tail point(s) trimmed, 19 bridge point(s) inserted over a gap of 2.13 m in "straight" mode (bridge curvature 0.00 1/m, tail 1.21 1/m, joint kink 34°). Final path: 439 points.
+[CAR 2] [INFO] [1797275306.932392530] [pid_controller_car2]: Loop closed: 1 tail point(s) trimmed, 19 bridge point(s) inserted over a gap of 2.13 m in "straight" mode (bridge curvature 0.00 1/m, tail 1.21 1/m, joint kink 34°). Final path: 439 points.
+[CAR 2] [INFO] [1797275306.939333381] [pid_controller_car2]: Trajectory loaded from CSV: 439 points (/home/user/.gemini/antigravity/scratch/f1tenth_track1_project/waypoints/smoothed_path.csv)
+[CAR 1] [INFO] [1797275306.939777163] [pid_controller_node]: Trajectory loaded from CSV: 439 points (/home/user/.gemini/antigravity/scratch/f1tenth_track1_project/waypoints/smoothed_path.csv)
+[CAR 1] [INFO] [1797275338.840806684] [pid_controller_node]: 🏁 Lap 1 completed | time: 31.850 s
+[CAR 2] [INFO] [1797275340.940295301] [pid_controller_car2]: 🏁 Lap 1 completed | time: 33.950 s
+[CAR 1] [INFO] [1797275370.090682230] [pid_controller_node]: 🏁 Lap 2 completed | time: 31.250 s  ⭐ best time
+[CAR 2] [INFO] [1797275373.090107490] [pid_controller_car2]: 🏁 Lap 2 completed | time: 32.150 s  ⭐ best time
+[CAR 1] [INFO] [1797275401.241791741] [pid_controller_node]: 🏁 Lap 3 completed | time: 31.151 s  ⭐ best time
+[CAR 2] [INFO] [1797275405.090269726] [pid_controller_car2]: 🏁 Lap 3 completed | time: 32.000 s  ⭐ best time
+[CAR 1] [INFO] [1797275432.390657651] [pid_controller_node]: 🏁 Lap 4 completed | time: 31.149 s  ⭐ best time
+[CAR 2] [INFO] [1797275437.190118015] [pid_controller_car2]: 🏁 Lap 4 completed | time: 32.100 s
+[CAR 1] [INFO] [1797275463.540714430] [pid_controller_node]: 🏁 Lap 5 completed | time: 31.150 s
+[CAR 2] [INFO] [1797275469.190170314] [pid_controller_car2]: 🏁 Lap 5 completed | time: 32.000 s  ⭐ best time
+[CAR 1] [INFO] [1797275494.840525446] [pid_controller_node]: 🏁 Lap 6 completed | time: 31.300 s
+[CAR 2] [INFO] [1797275501.390218713] [pid_controller_car2]: 🏁 Lap 6 completed | time: 32.200 s
+[CAR 1] [INFO] [1797275525.940948552] [pid_controller_node]: 🏁 Lap 7 completed | time: 31.100 s  ⭐ best time
+[CAR 2] [INFO] [1797275533.390635850] [pid_controller_car2]: 🏁 Lap 7 completed | time: 32.000 s
+[CAR 1] [INFO] [1797275557.140896533] [pid_controller_node]: 🏁 Lap 8 completed | time: 31.200 s
+[CAR 2] [INFO] [1797275565.491149415] [pid_controller_car2]: 🏁 Lap 8 completed | time: 32.100 s
+[CAR 1] [INFO] [1797275588.140854306] [pid_controller_node]: 🏁 Lap 9 completed | time: 31.000 s  ⭐ best time
+[CAR 2] [INFO] [1797275597.840891885] [pid_controller_car2]: 🏁 Lap 9 completed | time: 32.350 s
+[CAR 1] [INFO] [1797275619.490777647] [pid_controller_node]: 🏁 Lap 10 completed | time: 31.350 s
+[CAR 1] [INFO] [1797275619.491003776] [pid_controller_node]: 🎉 Completed target 10 laps! Best lap: 31.000 s. Stopping.
+[CAR 2] [INFO] [1797275662.240510002] [pid_controller_car2]: 🏁 Lap 10 completed | time: 64.400 s
+[CAR 2] [INFO] [1797275662.240796003] [pid_controller_car2]: 🎉 Completed target 10 laps! Best lap: 32.000 s. Stopping.
